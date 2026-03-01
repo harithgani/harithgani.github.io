@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Harithgani K - Professional Web Developer Portfolio. Showcasing projects, skills, and experience in front-end development." />
+    <title>Harithgani K | Web Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,700;1,800;1,900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <div class="bg-animated">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">HK<span class="dot">.</span></div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#skills" class="nav-link">Skills</a></li>
+            <li><a href="#projects" class="nav-link">Projects</a></li>
+            <li><a href="#education" class="nav-link">Education</a></li>
+            <li><a href="#certifications" class="nav-link">Certs</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" title="Switch theme">
+                <span class="theme-icon sun-icon">☀️</span>
+                <span class="theme-icon moon-icon">🌙</span>
+            </button>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="hero-badge">
+                    <span class="pulse-dot"></span> Available for Freelance
+                </div>
+                <h1 class="hero-name"><em>Harithgani <span class="gradient-text">K</span></em></h1>
+                <div class="hero-role">
+                    <span class="role-prefix">I'm a </span>
+                    <span class="role-typed" id="typedRole"></span>
+                    <span class="cursor-blink">|</span>
+                </div>
+                <p class="hero-objective">
+                    To build responsive, user-friendly, and modern websites for clients as a freelance web developer,
+                    while continuously improving my technical skills and delivering high-quality digital solutions.
+                </p>
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary" id="view-work-btn">View My Work</a>
+                    <a href="#contact" class="btn btn-outline" id="hire-me-btn">Hire Me</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="mailto:harithgni24@gmail.com" class="social-icon" title="Email" id="social-email">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </a>
+                    <a href="tel:6385150691" class="social-icon" title="Phone" id="social-phone">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path
+                                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.5 2 2 0 0 1 3.59 1H6.5a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.5a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.908.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                        </svg>
+                    </a>
+                    <a href="https://github.com" target="_blank" class="social-icon" title="GitHub" id="social-github">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path
+                                d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image-container">
+                <div class="hero-image-glow"></div>
+                <div class="hero-image-ring ring-1"></div>
+                <div class="hero-image-ring ring-2"></div>
+                <div class="hero-img-wrapper">
+                    <img src="profile.jpg" alt="Harithgani K - Web Developer" class="hero-img" id="hero-profile-img" />
+                </div>
+                <div class="float-badge badge-1">
+                    <span>💻</span> Web Dev
+                </div>
+                <div class="float-badge badge-2">
+                    <span>⚡</span> React JS
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Who I Am</span>
+                <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                <p class="section-subtitle">Passionate developer crafting digital experiences</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-stats" data-animate="slide-left">
+                    <div class="stat-card" id="stat-projects">
+                        <div class="stat-number">2<span class="stat-plus">+</span></div>
+                        <div class="stat-label">Projects</div>
+                    </div>
+                    <div class="stat-card" id="stat-certs">
+                        <div class="stat-number">3<span class="stat-plus">+</span></div>
+                        <div class="stat-label">Certifications</div>
+                    </div>
+                    <div class="stat-card" id="stat-internship">
+                        <div class="stat-number">1<span class="stat-plus"></span></div>
+                        <div class="stat-label">Internship</div>
+                    </div>
+                    <div class="stat-card" id="stat-skills">
+                        <div class="stat-number">5<span class="stat-plus">+</span></div>
+                        <div class="stat-label">Tech Skills</div>
+                    </div>
+                </div>
+                <div class="about-text-block" data-animate="slide-right">
+                    <h3>Hello! I'm <span class="gradient-text name-italic">Harithgani K</span></h3>
+                    <p>
+                        I'm a passionate front-end developer and computer science student at M. Kumarasamy College of
+                        Engineering, Karur.
+                        I love transforming ideas into visually stunning, responsive web applications that provide
+                        seamless user experiences.
+                    </p>
+                    <p>
+                        With hands-on experience from my internship at SkillBut Technologies as a Front-End Developer,
+                        I've honed my abilities in building modern, dynamic web interfaces using HTML, CSS, JavaScript,
+                        and React JS.
+                    </p>
+                    <div class="about-info-grid">
+                        <div class="info-item">
+                            <span class="info-label">📍 Location</span>
+                            <span class="info-value">Nagapattinam, Tamil Nadu</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">📧 Email</span>
+                            <span class="info-value">harithgni24@gmail.com</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">📱 Mobile</span>
+                            <span class="info-value">+91 6385150691</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">🎓 College</span>
+                            <span class="info-value">M. Kumarasamy College of Engg.</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary" id="about-contact-btn">Get In Touch</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section class="section section-dark" id="skills">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">What I Know</span>
+                <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+                <p class="section-subtitle">Technologies and tools I work with</p>
+            </div>
+            <div class="skills-container">
+                <div class="skills-category" data-animate="fade-up">
+                    <h3 class="skills-cat-title">Technical Skills</h3>
+                    <div class="skills-grid">
+                        <div class="skill-card" id="skill-html">
+                            <div class="skill-icon html-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z" />
+                                </svg>
+                            </div>
+                            <div class="skill-name">HTML5</div>
+                            <div class="skill-bar-wrap">
+                                <div class="skill-bar" data-width="95"></div>
+                            </div>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                        <div class="skill-card" id="skill-css">
+                            <div class="skill-icon css-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.413z" />
+                                </svg>
+                            </div>
+                            <div class="skill-name">CSS3</div>
+                            <div class="skill-bar-wrap">
+                                <div class="skill-bar" data-width="90"></div>
+                            </div>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="skill-card" id="skill-js">
+                            <div class="skill-icon js-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z" />
+                                </svg>
+                            </div>
+                            <div class="skill-name">JavaScript</div>
+                            <div class="skill-bar-wrap">
+                                <div class="skill-bar" data-width="80"></div>
+                            </div>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="skill-card" id="skill-react">
+                            <div class="skill-icon react-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09c.15 0 .287.032.405.094.539.304.836 1.229.636 2.find.439-.023.088-.042.173-.065.26a19.38 19.38 0 0 0-1.062-.245c-.14-.499-.298-.975-.465-1.418.386-.188.752-.293 1.084-.293l.002-.001zm-9.54.04c.337 0 .708.104 1.095.295-.168.443-.326.92-.465 1.418a18.73 18.73 0 0 0-1.063.246c-.021-.086-.04-.17-.063-.258-.2-1.01.094-1.935.634-2.238a.895.895 0 0 1 .404-.095l-.542.632zM12 8.497c.51 0 1.015.037 1.5.104.42.593.828 1.26 1.2 1.98.37.717.685 1.436.94 2.14a24.093 24.093 0 0 1-.94 2.143 24.026 24.026 0 0 1-1.2 1.98c-.485.067-.99.104-1.5.104-.51 0-1.015-.037-1.5-.104a24.15 24.15 0 0 1-1.2-1.98 23.937 23.937 0 0 1-.94-2.143c.255-.704.57-1.423.94-2.14.372-.72.78-1.387 1.2-1.98.485-.067.99-.104 1.5-.104zm-3.902.705c-.19.48-.37.98-.526 1.496a18.738 18.738 0 0 0-1.5.525 18.817 18.817 0 0 0 .526 1.5c.43-.195.882-.374 1.35-.525a18.748 18.748 0 0 0 .15-2.996zm7.804 0a18.835 18.835 0 0 0 .15 2.996c.468.15.92.33 1.35.525.188-.487.37-.99.526-1.5a18.838 18.838 0 0 0-1.5-.525 18.826 18.826 0 0 0-.526-1.496zM12 14.906c-.347 0-.69-.014-1.026-.04-.19.294-.388.586-.592.871-.626.884-1.277 1.657-1.882 2.305.88.42 1.97.65 3.06.65 1.09 0 2.18-.23 3.06-.65-.605-.648-1.256-1.42-1.882-2.305a19.3 19.3 0 0 1-.592-.871c-.336.026-.68.04-1.026.04h-.12z" />
+                                </svg>
+                            </div>
+                            <div class="skill-name">React JS</div>
+                            <div class="skill-bar-wrap">
+                                <div class="skill-bar" data-width="65"></div>
+                            </div>
+                            <span class="skill-percent">65%</span>
+                        </div>
+                        <div class="skill-card" id="skill-java">
+                            <div class="skill-icon java-icon">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path
+                                        d="M8.851 18.56s-.917.534.653.714c1.902.218 2.874.187 4.969-.211 0 0 .552.346 1.321.646-4.699 2.013-10.633-.118-6.943-1.149M8.276 15.933s-1.028.761.542.924c2.032.209 3.636.227 6.413-.308 0 0 .384.389.987.602-5.679 1.661-12.007.13-7.942-1.218M13.116 11.475c1.158 1.333-.304 2.533-.304 2.533s2.939-1.518 1.589-3.418c-1.261-1.772-2.228-2.652 3.007-5.688 0-.001-8.216 2.051-4.292 6.573M19.33 20.504s.679.559-.747.991c-2.712.822-11.288 1.069-13.669.033-.856-.373.75-.89 1.254-.998.527-.114.828-.093.828-.093-.953-.671-6.156 1.317-2.643 1.887 9.58 1.553 17.462-.7 14.977-1.82M9.292 13.21s-4.362 1.036-1.544 1.412c1.189.159 3.561.123 5.77-.062 1.806-.152 3.618-.477 3.618-.477s-.637.272-1.098.587c-4.429 1.165-12.986.623-10.522-.568 2.082-1.006 3.776-.892 3.776-.892M17.116 17.584c4.503-2.34 2.421-4.589.968-4.285-.355.074-.515.138-.515.138s.132-.207.385-.297c2.875-1.011 5.086 2.981-.928 4.562 0-.001.07-.062.09-.118M14.401 0s2.494 2.494-2.365 6.33c-3.896 3.077-.888 4.832-.001 6.836-2.274-2.053-3.943-3.858-2.824-5.539 1.644-2.469 6.197-3.665 5.19-7.627M9.734 23.924c4.322.277 10.959-.153 11.116-2.198 0 0-.302.775-3.572 1.391-3.688.694-8.239.613-10.937.168 0-.001.553.457 3.393.639" />
+                                </svg>
+                            </div>
+                            <div class="skill-name">Java</div>
+                            <div class="skill-bar-wrap">
+                                <div class="skill-bar" data-width="60"></div>
+                            </div>
+                            <span class="skill-percent">60%</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="skills-category" data-animate="zoom-in">
+                    <h3 class="skills-cat-title">Soft Skills</h3>
+                    <div class="soft-skills-grid">
+                        <div class="soft-skill-item" id="soft-communication">
+                            <div class="soft-skill-icon">🗣️</div>
+                            <div class="soft-skill-name">Communication</div>
+                        </div>
+                        <div class="soft-skill-item" id="soft-teamwork">
+                            <div class="soft-skill-icon">🤝</div>
+                            <div class="soft-skill-name">Team Work</div>
+                        </div>
+                        <div class="soft-skill-item" id="soft-problem">
+                            <div class="soft-skill-icon">🧠</div>
+                            <div class="soft-skill-name">Problem Solving</div>
+                        </div>
+                        <div class="soft-skill-item" id="soft-time">
+                            <div class="soft-skill-icon">⏱️</div>
+                            <div class="soft-skill-name">Time Management</div>
+                        </div>
+                        <div class="soft-skill-item" id="soft-creative">
+                            <div class="soft-skill-icon">🎨</div>
+                            <div class="soft-skill-name">Creativity</div>
+                        </div>
+                        <div class="soft-skill-item" id="soft-adapt">
+                            <div class="soft-skill-icon">🔄</div>
+                            <div class="soft-skill-name">Adaptability</div>
+                        </div>
+                        <div class="soft-skill-item" id="soft-attention">
+                            <div class="soft-skill-icon">🔍</div>
+                            <div class="soft-skill-name">Attention to Detail</div>
+                        </div>
+                        <div class="soft-skill-item" id="soft-leadership">
+                            <div class="soft-skill-icon">🚀</div>
+                            <div class="soft-skill-name">Self Motivated</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== PROJECTS SECTION ===== -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">What I Built</span>
+                <h2 class="section-title">My <span class="gradient-text">Projects</span></h2>
+                <p class="section-subtitle">Real-world applications I've developed</p>
+            </div>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <div class="project-card" id="project-chatbot" data-animate="slide-left">
+                    <div class="project-image">
+                        <div class="project-img-placeholder chatbot-bg">
+                            <div class="project-icon-large">🤖</div>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-tags">
+                                <span class="tag">AI</span>
+                                <span class="tag">NLP</span>
+                                <span class="tag">Web</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-number">01</div>
+                        <h3 class="project-title">Campus Navigation Chatbot</h3>
+                        <p class="project-desc">
+                            An intelligent chatbot designed to help students, staff, and visitors easily locate
+                            buildings,
+                            classrooms, laboratories, offices, and other important facilities within a college campus.
+                            Uses AI and NLP to provide accurate directions and 24/7 assistance.
+                        </p>
+                        <div class="project-highlights">
+                            <span class="highlight">✅ AI Powered</span>
+                            <span class="highlight">✅ 24/7 Assistance</span>
+                            <span class="highlight">✅ Real-time Directions</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" id="project-weather" data-animate="slide-right">
+                    <div class="project-image">
+                        <div class="project-img-placeholder weather-bg">
+                            <div class="project-icon-large">🌤️</div>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-tags">
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">API</span>
+                                <span class="tag">UI/UX</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-number">02</div>
+                        <h3 class="project-title">Weather App</h3>
+                        <p class="project-desc">
+                            A smart application that provides real-time weather updates and forecasts for any location.
+                            Integrates with live weather APIs like OpenWeatherMap to display temperature, humidity,
+                            wind speed, and upcoming forecasts to help plan daily activities.
+                        </p>
+                        <div class="project-highlights">
+                            <span class="highlight">✅ Live Weather Data</span>
+                            <span class="highlight">✅ City Search</span>
+                            <span class="highlight">✅ Forecast View</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== EDUCATION SECTION ===== -->
+    <section class="section section-dark" id="education">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">My Journey</span>
+                <h2 class="section-title">Education & <span class="gradient-text">Experience</span></h2>
+                <p class="section-subtitle">Academic background and professional training</p>
+            </div>
+            <div class="timeline">
+
+                <div class="timeline-item" id="timeline-college" data-animate="slide-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">🎓 Current</div>
+                        <h3>B.E. Computer Science & Engineering</h3>
+                        <h4>M. Kumarasamy College of Engineering, Karur</h4>
+                        <p>Currently pursuing my Bachelor's degree in Computer Science and Engineering, gaining
+                            expertise in software development, web technologies, data structures, and modern programming
+                            paradigms.</p>
+                        <div class="timeline-tags">
+                            <span>Computer Science</span>
+                            <span>Engineering</span>
+                            <span>Karur, TN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" id="timeline-school12" data-animate="slide-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">📚 12th Std</div>
+                        <h3>Higher Secondary (12th Standard)</h3>
+                        <h4>St. Xavier's Higher Secondary School, Neermulai, Nagapattinam</h4>
+                        <p>Completed Higher Secondary education with focus on core sciences and mathematics, laying a
+                            strong analytical foundation for engineering studies.</p>
+                        <div class="timeline-tags">
+                            <span>Science Stream</span>
+                            <span>Nagapattinam, TN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" id="timeline-school10" data-animate="slide-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-badge">📖 10th Std</div>
+                        <h3>Secondary School (10th Standard)</h3>
+                        <h4>St. Xavier's Higher Secondary School, Neermulai, Nagapattinam</h4>
+                        <p>Completed Secondary School education with strong academic performance, building the
+                            fundamental knowledge base for further studies.</p>
+                        <div class="timeline-tags">
+                            <span>Secondary Education</span>
+                            <span>Nagapattinam, TN</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item internship-item" id="timeline-internship" data-animate="slide-right">
+                    <div class="timeline-dot internship-dot"></div>
+                    <div class="timeline-content internship-card">
+                        <div class="timeline-badge internship-badge">💼 Internship</div>
+                        <h3>Front-End Developer Intern</h3>
+                        <h4>SkillBut Technologies</h4>
+                        <p>Gained hands-on professional experience in front-end web development. Worked on building
+                            responsive, modern web interfaces, collaborating with development teams, and implementing
+                            UI/UX best practices.</p>
+                        <div class="internship-details">
+                            <span class="intern-detail">⏱️ Duration: 1 Month</span>
+                            <span class="intern-detail">🏢 SkillBut Technologies</span>
+                            <span class="intern-detail">💻 Front-End Dev</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS SECTION ===== -->
+    <section class="section" id="certifications">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Achievements</span>
+                <h2 class="section-title">Certifications & <span class="gradient-text">Awards</span></h2>
+                <p class="section-subtitle">Recognition of my learning and accomplishments</p>
+            </div>
+            <div class="certs-grid">
+
+                <div class="cert-card" id="cert-java-fullstack" data-animate="zoom-in" data-delay="0">
+                    <div class="cert-icon">🏆</div>
+                    <div class="cert-body">
+                        <div class="cert-provider">Revamp Academy</div>
+                        <h3 class="cert-title">Java Full Stack Course</h3>
+                        <p class="cert-desc">Comprehensive 3-month Java Full Stack development course covering
+                            front-end, back-end, databases, and deployment best practices.</p>
+                        <div class="cert-meta">
+                            <span class="cert-duration">⏱️ 3 Months</span>
+                            <span class="cert-badge verified">✓ Certified</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cert-card" id="cert-java-prog" data-animate="zoom-in" data-delay="150">
+                    <div class="cert-icon">☕</div>
+                    <div class="cert-body">
+                        <div class="cert-provider">Revamp Academy</div>
+                        <h3 class="cert-title">Java Programming</h3>
+                        <p class="cert-desc">In-depth 3-month Java programming certification covering OOP concepts, data
+                            structures, algorithms, and practical Java development skills.</p>
+                        <div class="cert-meta">
+                            <span class="cert-duration">⏱️ 3 Months</span>
+                            <span class="cert-badge verified">✓ Certified</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cert-card" id="cert-sitepark" data-animate="zoom-in" data-delay="300">
+                    <div class="cert-icon">🥇</div>
+                    <div class="cert-body">
+                        <div class="cert-provider">Competition Award</div>
+                        <h3 class="cert-title">SitePark — Website Competition</h3>
+                        <p class="cert-desc">Participation certificate from the prestigious SitePark website
+                            competition, demonstrating web development skills in a competitive environment.</p>
+                        <div class="cert-meta">
+                            <span class="cert-duration">🏅 Competition</span>
+                            <span class="cert-badge award">★ Award</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section class="section section-dark" id="contact">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Let's Connect</span>
+                <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+                <p class="section-subtitle">I'm available for freelance projects & opportunities</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info" data-animate="slide-left">
+                    <h3>Let's Work Together!</h3>
+                    <p>Whether you need a website built from scratch, want to improve an existing one, or just want to
+                        say hi — my inbox is always open. I respond within 24 hours!</p>
+                    <div class="contact-cards">
+                        <a href="mailto:harithgni24@gmail.com" class="contact-card" id="contact-email-card">
+                            <div class="contact-card-icon email-card">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-card-label">Email</div>
+                                <div class="contact-card-value">harithgni24@gmail.com</div>
+                            </div>
+                        </a>
+                        <a href="tel:6385150691" class="contact-card" id="contact-phone-card">
+                            <div class="contact-card-icon phone-card">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.5 2 2 0 0 1 3.59 1H6.5a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.5a16 16 0 0 0 6 6l.86-.86a2 2 0 0 1 2.11-.45c.908.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-card-label">Phone</div>
+                                <div class="contact-card-value">+91 6385150691</div>
+                            </div>
+                        </a>
+                        <div class="contact-card" id="contact-location-card">
+                            <div class="contact-card-icon location-card">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="contact-card-label">Location</div>
+                                <div class="contact-card-value">Nagapattinam, Tamil Nadu</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" data-animate="slide-right">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project Discussion" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
+                            required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+                        <span>Send Message</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13" />
+                            <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                        </svg>
+                    </button>
+                    <div class="form-success" id="formSuccess" style="display:none;">
+                        ✅ Thank you! Your message has been sent successfully.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== DECLARATION SECTION ===== -->
+    <section class="section declaration-section" id="declaration">
+        <div class="container">
+            <div class="declaration-card" data-animate="zoom-in">
+                <div class="declaration-icon">📜</div>
+                <h2>Declaration</h2>
+                <p>
+                    I hereby declare that all the information provided in this portfolio is true and correct to the best
+                    of my knowledge and belief.
+                    I take full responsibility for the accuracy of the details mentioned above and affirm that I am
+                    committed to maintaining
+                    the highest standards of integrity and professionalism in my work as a web developer.
+                </p>
+                <div class="declaration-footer">
+                    <div class="declaration-sign">
+                        <span class="sign-text">Harithgani K</span>
+                        <span class="sign-sub">Web Developer</span>
+                    </div>
+                    <div class="declaration-date">
+                        <span class="date-text">March 2026</span>
+                        <span class="date-sub">Date</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">HK<span class="dot">.</span></div>
+            <p class="footer-text">Designed & Built by <strong>Harithgani K</strong></p>
+            <p class="footer-sub">Web Developer | Tamil Nadu, India</p>
+            <div class="footer-links">
+                <a href="#hero">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Harithgani K. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polyline points="18 15 12 9 6 15" />
+        </svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
